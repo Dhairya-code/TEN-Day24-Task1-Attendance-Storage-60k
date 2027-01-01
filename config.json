@@ -1,0 +1,7 @@
+{
+  "appName": "Student Attendance Portal — Day 24 Task 1",
+  "port": 3045,
+  "totalRecords": 60000,
+  "pageSize": 24,
+  "maxQueryLength": 100
+}
